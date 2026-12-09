@@ -10,8 +10,8 @@ the expenses from the terminal. Data is stored in a local JSON file.
 ## Installation
 
 ```
-git clone https://github.com/grogu-sudo/CLI-expense-tracker-.git
-cd CLI-expense-tracker-
+git clone https://github.com/grogu-sudo/CLI-expense-tracker.git
+cd CLI-expense-tracker
 go build -o expense-tracker
 ```
 

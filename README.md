@@ -1,6 +1,6 @@
 # CLI Expense Tracker
 
-A CLI expense tracker written in Go that includes commands such as Add, list, delete, and summarize
+A CLI expense tracker written in Go that includes commands such as add, list, delete, and summarize
 the expenses from the terminal. Data is stored in a local JSON file.
 
 ## Requirements
